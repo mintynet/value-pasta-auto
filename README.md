@@ -169,6 +169,9 @@ Powertrain, Body and Chassis ECU's have 3.5" NEXTION HMI [NEXTION](https://www.i
 | 19| INTB2| N/C|
 | 20| D3| White to PIN 11|
 
+## END CAP PCB
+[End Cap GERBER v1.0](/Hardware/end-cap%20GERBER%20files%20v1.0.zip)
+
 ## Arduino Bluetooth CAR
 An Arduino based remote car can be controlled using #Value-Pasta-Auto. Minor changes for the lights were made to the code to control the lights from Value-Pasta-Auto. Arduino Sketch is in the Software folder.
 <br>[Link to Amazon Freenove 4WD Car Kit](https://www.amazon.co.uk/gp/product/B07YBQ73CH/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1) 
